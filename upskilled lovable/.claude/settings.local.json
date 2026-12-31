@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php -l \"c:/Kiro/upskilled lovable/claude-upskilled-plugin/claude-upskilled.php\")"
+    ]
+  }
+}
